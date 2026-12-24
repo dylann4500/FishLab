@@ -583,5 +583,5 @@ of the study ran at.
 
 ## Status and license
 
-Research code, single author, actively developed. There is currently **no license file**, so default
-copyright applies and the code is not open source. If you would like to use any of it, open an issue.
+Research code, single author, actively developed. Released under the [MIT license](LICENSE), except for
+two files ported from another project, which are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
